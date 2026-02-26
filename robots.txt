@@ -1,0 +1,2 @@
+# Direct link to your sitemap
+Sitemap: https://www.homeofhutto.tech/sitemap.xml
